@@ -158,7 +158,7 @@
 			}
 			"CTFPlayer::m_flLastDamageTime"
 			{
-				"linux"		"8980"
+				"linux"		"8984"
 				"windows"	"8972"
 			}
 			"CTFPlayerShared::m_pOuter"
@@ -361,7 +361,7 @@
 				"library"	"server"
 				"linux"		"@_ZN23CLagCompensationManager20StartLagCompensationEP11CBasePlayerP8CUserCmd"
 				"linux64"	"@_ZN23CLagCompensationManager20StartLagCompensationEP11CBasePlayerP8CUserCmd"
-				"windows"	"\x55\x8B\xEC\x83\xEC\x28\x57\x8B\xF9\x89\x7D\xE4"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x2C\x57\x8B\xF9\x89\x7D\xE0\x83\xBF\x14\x4D\x01\x00\x00\x74\x2A"
 				"windows64"	"\x40\x55\x57\x41\x55\x48\x81\xEC\xA0\x00\x00\x00"
 			}
 			"CLagCompensationManager::FinishLagCompensation()"
@@ -370,7 +370,7 @@
 				"library"	"server"
 				"linux"		"@_ZN23CLagCompensationManager21FinishLagCompensationEP11CBasePlayer"
 				"linux64"	"@_ZN23CLagCompensationManager21FinishLagCompensationEP11CBasePlayer"
-				"windows"	"\x55\x8B\xEC\x83\xEC\x44\x8B\x15\x2A\x2A\x2A\x2A\x53\x56\x33\xF6"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x6C\x8B\x15\x2A\x2A\x2A\x2A\x53\x56\x33\xF6\x8B\xD9\x89\x75\xA8"
 				"windows64"	"\x4C\x8B\xDC\x49\x89\x4B\x08\x53\x48\x81\xEC\xD0\x00\x00\x00"
 			}
 			"CTFWeaponBaseMelee::Smack()"
